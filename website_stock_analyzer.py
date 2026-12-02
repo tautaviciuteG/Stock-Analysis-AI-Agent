@@ -181,8 +181,22 @@ st.markdown(
         color: #475569 !important;
     }
 
-    [data-testid="stMetricDelta"] {
-        font-size: 0.8rem !important;
+        [data-testid="stMetricDelta"],
+    [data-testid="stMetricDelta"] > div {
+        background: transparent !important;
+        box-shadow: none !important;
+    }
+    
+    [data-testid="stMetricDelta"]:has(svg[data-testid="stMetricDeltaIcon-Up"]) * {
+        color: #15803D !important;
+    }
+    
+    [data-testid="stMetricDelta"]:has(svg[data-testid="stMetricDeltaIcon-Down"]) * {
+        color: #B91C1C !important;
+    }
+    
+    [data-testid="stMetricDelta"] svg {
+        fill: currentColor !important;
     }
 
     [data-testid="stDataFrame"] {
